@@ -9,7 +9,7 @@ ssh_public_key_path = "~/.ssh/yc_tf.pub"
 vm_user             = "ubuntu"
 
 ssh_access = {
-  rule_name = "ssh-from-my-ip"
+  rule      = "ssh"
   ip        = "95.163.176.150/32"
 }
 

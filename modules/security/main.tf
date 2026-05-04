@@ -38,7 +38,6 @@ resource "yandex_vpc_security_group" "postgres" {
 
   ingress {
     protocol          = "TCP"
-    description       = "postgres-from-private-server"
     security_group_id = yandex_vpc_security_group.private.id
     port              = 6432
   }

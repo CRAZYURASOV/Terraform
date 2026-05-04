@@ -1,0 +1,1 @@
+ssh -J ubuntu@bast ubuntu@pr

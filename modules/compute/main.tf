@@ -6,7 +6,6 @@ resource "yandex_compute_instance" "bastion" {
   name        = "tf-bastion"
   hostname    = "tf-bastion"
   zone        = var.zone
-  description = "Bastion host with public IP"
 
   resources {
     cores         = 2
@@ -37,7 +36,6 @@ resource "yandex_compute_instance" "private_server" {
   name        = "tf-private"
   hostname    = "tf-private"
   zone        = var.zone
-  description = "Private server without public IP"
 
   resources {
     cores         = 2
