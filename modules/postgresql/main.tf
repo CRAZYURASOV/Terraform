@@ -21,7 +21,7 @@ resource "yandex_mdb_postgresql_cluster" "this" {
   }
 }
 
-resource "yandex_mdb_postgresql_user" "app" {
+resource "yandex_mdb_postgresql_user" "user" {
   cluster_id = yandex_mdb_postgresql_cluster.this.id
   name       = var.db_user
   password   = var.pg_password
@@ -30,5 +30,5 @@ resource "yandex_mdb_postgresql_user" "app" {
 resource "yandex_mdb_postgresql_database" "app" {
   cluster_id = yandex_mdb_postgresql_cluster.this.id
   name       = var.db_name
-  owner      = yandex_mdb_postgresql_user.app.name
+  owner      = yandex_mdb_postgresql_user.user.name
 }

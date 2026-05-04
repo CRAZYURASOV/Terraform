@@ -11,5 +11,5 @@ output "db_name" {
 }
 
 output "db_user" {
-  value = yandex_mdb_postgresql_user.app.name
+  value = yandex_mdb_postgresql_user.user.name
 }

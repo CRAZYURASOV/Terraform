@@ -22,7 +22,7 @@ resource "yandex_vpc_subnet" "public" {
   name           = var.public_subnet_name
   zone           = var.zone
   network_id     = yandex_vpc_network.this.id
-  v4_cidr_blocks = [var.public_cidr]
+  v4_cidr_blocks = [var.public_cidr] # писок IPv4-диапазонов, которыми будет пользоваться публичная подсеть
 }
 
 resource "yandex_vpc_subnet" "private" {
