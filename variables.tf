@@ -22,7 +22,6 @@ variable "ssh_public_key_path" {
 }
 
 variable "vm_user" {
- 
   type        = string
   default     = "ubuntu"
 }
