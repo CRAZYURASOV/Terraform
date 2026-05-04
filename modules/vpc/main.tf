@@ -13,7 +13,7 @@ resource "yandex_vpc_route_table" "private_route_table" {
   network_id = yandex_vpc_network.this.id
 
   static_route {
-    destination_prefix = "0.0.0.0/0"
+    destination_prefix = "0.0.0.0/0"  # внешний трафик из private subnet отправляется через nat
     gateway_id         = yandex_vpc_gateway.nat_gateway.id
   }
 }
